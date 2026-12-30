@@ -16,6 +16,12 @@
     "reviewer": {
       "system_prompt": "prompts/reviewer.md"
     },
+    "opener": {
+      "system_prompt": "prompts/opener.md",
+      "model": "claude-haiku-5.5",
+      "reasoning_effort": null,
+      "context_tier": "default"
+    },
     "explorer": {
       "system_prompt": "prompts/explorer.md",
       "memory": true,
